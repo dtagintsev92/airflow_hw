@@ -1,0 +1,19 @@
+{"timestamp":"2025-09-30T19:57:06.354181Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2025-09-30T19:57:06.380915Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hw_dag.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2025-09-30T19:57:45.174863Z","level":"error","event":"Process timed out, PID: 1882","logger":"airflow.models.dagbag","filename":"dagbag.py","lineno":134}
+{"timestamp":"2025-09-30T19:57:46.521323Z","level":"error","event":"Exception ignored in: <function WeakKeyDictionary.__init__.<locals>.remove at 0x741b20c4c220>","logger":"task.stderr"}
+{"timestamp":"2025-09-30T19:57:46.565078Z","level":"error","event":"Traceback (most recent call last):","logger":"task.stderr"}
+{"timestamp":"2025-09-30T19:57:46.567479Z","level":"error","event":"  File \"/usr/python/lib/python3.12/weakref.py\", line 369, in remove","logger":"task.stderr"}
+{"timestamp":"2025-09-30T19:57:46.574389Z","level":"error","event":"    def remove(k, selfref=ref(self)):","logger":"task.stderr"}
+{"timestamp":"2025-09-30T19:57:46.593064Z","level":"error","event":"","logger":"task.stderr"}
+{"timestamp":"2025-09-30T19:57:46.606295Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py\", line 135, in handle_timeout","logger":"task.stderr"}
+{"timestamp":"2025-09-30T19:57:46.609007Z","level":"error","event":"    raise AirflowTaskTimeout(error_message)","logger":"task.stderr"}
+{"timestamp":"2025-09-30T19:57:46.610365Z","level":"error","event":"airflow.exceptions.AirflowTaskTimeout: DagBag import timeout for /opt/airflow/dags/hw_dag.py after 30.0s.","logger":"task.stderr"}
+{"timestamp":"2025-09-30T19:57:46.616679Z","level":"error","event":"Please take a look at these docs to improve your DAG import time:","logger":"task.stderr"}
+{"timestamp":"2025-09-30T19:57:46.625171Z","level":"error","event":"* https://airflow.apache.org/docs/apache-airflow/3.1.0/best-practices.html#top-level-python-code","logger":"task.stderr"}
+{"timestamp":"2025-09-30T19:57:46.628862Z","level":"error","event":"* https://airflow.apache.org/docs/apache-airflow/3.1.0/best-practices.html#reducing-dag-complexity, PID: 1882","logger":"task.stderr"}
+{"timestamp":"2025-09-30T19:57:52.851911Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/hw_dag.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2025-09-30T19:57:53.361012Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2025-09-30T19:57:53.364688Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2025-09-30T19:57:53.368722Z","level":"info","event":"Current task name:pipeline","logger":"task.stdout"}
+{"timestamp":"2025-09-30T19:57:53.369547Z","level":"info","event":"Dag name:car_price_prediction","logger":"task.stdout"}
